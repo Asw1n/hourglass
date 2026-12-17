@@ -1,0 +1,19 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Hourglass",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/status": {
+      "get": {
+        "summary": "Get hourglass status",
+        "responses": {
+          "200": {
+            "description": "Current hourglass status"
+          }
+        }
+      }
+    }
+  }
+}

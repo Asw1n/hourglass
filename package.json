@@ -1,0 +1,48 @@
+{
+  "name": "signalk-hourglass",
+  "version": "0.1.0",
+  "description": "An hourglass widget for Freeboard in Signal K.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "icon.png",
+    "index.js",
+    "public/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "openApi.json",
+    "test/"
+  ],
+  "scripts": {
+    "test": "node --test test/**/*.test.js",
+    "build": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "signalk-server": ">=2.35.0"
+  },
+  "author": "aswin.bouwmeester@gmail.com",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Asw1n/hourglass.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Asw1n/hourglass/issues"
+  },
+  "homepage": "https://github.com/Asw1n/hourglass#readme",
+  "keywords": [
+    "signalk-node-server-plugin",
+    "signalk-category-instruments",
+    "signalk-embeddable-webapp"
+  ],
+  "signalk-plugin-enabled-by-default": true,
+  "signalk": {
+    "appIcon": "./icon.png",
+    "displayName": "Hourglass"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a problem with Hourglass
+labels:
+  - bug
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the visible problem and the expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include Signal K server version, Node.js version, browser, and plugin version.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Install the plugin
+        2. Open Freeboard
+        3. Add the Hourglass widget
