@@ -29,4 +29,6 @@ npm run build
 
 ## Project status
 
-The first implementation task is to create the Freeboard widget and define which Signal K values it will display.
+Hourglass is planned as a normal Freeboard-SK plotter widget: an iframe hosted by the plugin and registered through the `plotterExtensions` resource API.
+
+The first implementation task is to define the widget inputs and behavior, then register the manifest and iframe assets.

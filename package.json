@@ -37,6 +37,7 @@
   "keywords": [
     "signalk-node-server-plugin",
     "signalk-category-instruments",
+    "signalk-category-plotter-extensions",
     "signalk-embeddable-webapp"
   ],
   "signalk-plugin-enabled-by-default": true,
